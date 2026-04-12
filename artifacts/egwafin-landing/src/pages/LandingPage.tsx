@@ -36,18 +36,21 @@ function Counter({ from = 0, to, duration = 2, suffix = "" }: { from?: number, t
   const nodeRef = useRef<HTMLSpanElement>(null);
   const inView = useInView(nodeRef, { once: true, margin: "-50px" });
 
-  useEffect(() => {
-    if (inView && nodeRef.current) {
-      const controls = animate(from, to, {
-        duration,
-        onUpdate(value) {
-          if (nodeRef.current) {
-            nodeRef.current.textContent = Math.round(value).toString() + suffix;
-          }
-        },
-      });
-      return () => controls.stop();
-    }
+useEffect(() => {
+    // FIX: If not in view or ref is missing, exit immediately.
+    // This ensures all code paths are handled.
+    if (!inView || !nodeRef.current) return;
+
+    const controls = animate(from, to, {
+      duration,
+      onUpdate(value) {
+        if (nodeRef.current) {
+          nodeRef.current.textContent = Math.round(value).toString() + suffix;
+        }
+      },
+    });
+
+    return () => controls.stop();
   }, [from, to, duration, suffix, inView]);
 
   return <span ref={nodeRef}>{from}{suffix}</span>;
