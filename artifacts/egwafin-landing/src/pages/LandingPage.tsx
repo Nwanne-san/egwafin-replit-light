@@ -336,7 +336,7 @@ function Stats() {
           </div>
           <div className="flex flex-col items-center justify-center text-center px-4">
             <div className="text-3xl md:text-4xl font-extrabold text-primary mb-2">
-              <Counter to={20} suffix="L+" />
+              <Counter to={20} suffix="B+" />
             </div>
             <div className="text-sm md:text-base font-medium text-gray-600">Naira Disbursed</div>
           </div>
