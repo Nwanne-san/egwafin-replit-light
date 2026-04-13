@@ -613,9 +613,9 @@ function Products() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   const products = [
-    { title: "BizBoost - SME Loans", desc: "Flexible financing to restock inventory, purchase equipment, or expand operations.", icon: Package, color: "text-blue-600", bg: "bg-blue-100" },
-    { title: "NomA - Agricultural Loans", desc: "Tailored credit facilities aligned with seasonal farming cycles and harvest periods.", icon: Sprout, color: "text-primary", bg: "bg-green-100" },
-    { title: "MoW - Personal Finance", desc: "Quick access to funds for personal projects, education, or unexpected expenses.", icon: Users, color: "text-secondary", bg: "bg-amber-100" }
+    { title: "BizBoost", desc: "Flexible financing to restock inventory, purchase equipment, or expand operations.", icon: Package, color: "text-blue-600", bg: "bg-blue-100" },
+    { title: "NomA", desc: "Tailored credit facilities aligned with seasonal farming cycles and harvest periods.", icon: Sprout, color: "text-primary", bg: "bg-green-100" },
+    { title: "MoW", desc: "Quick access to funds for personal projects, education, or unexpected expenses.", icon: Users, color: "text-secondary", bg: "bg-amber-100" }
   ];
 
   return (
