@@ -613,9 +613,9 @@ function Products() {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   const products = [
-    { title: "SME Loans", desc: "Flexible financing to restock inventory, purchase equipment, or expand operations.", icon: Package, color: "text-blue-600", bg: "bg-blue-100" },
-    { title: "Agricultural Loans", desc: "Tailored credit facilities aligned with seasonal farming cycles and harvest periods.", icon: Sprout, color: "text-primary", bg: "bg-green-100" },
-    { title: "Personal Loans", desc: "Quick access to funds for personal projects, education, or unexpected expenses.", icon: Users, color: "text-secondary", bg: "bg-amber-100" }
+    { title: "BizBoost - SME Loans", desc: "Flexible financing to restock inventory, purchase equipment, or expand operations.", icon: Package, color: "text-blue-600", bg: "bg-blue-100" },
+    { title: "NomA - Agricultural Loans", desc: "Tailored credit facilities aligned with seasonal farming cycles and harvest periods.", icon: Sprout, color: "text-primary", bg: "bg-green-100" },
+    { title: "MoW - Personal Finance", desc: "Quick access to funds for personal projects, education, or unexpected expenses.", icon: Users, color: "text-secondary", bg: "bg-amber-100" }
   ];
 
   return (
@@ -671,7 +671,7 @@ function Testimonials() {
     {
       name: "Chiamaka Nwosu",
       role: "Owner, Chi Retail Stores",
-      text: "When I needed to restock for the festive season, the quick SME loan from Egwafin was a lifesaver. The process was straightforward, without the endless paperwork traditional banks ask for.",
+      text: "When I needed to restock for the festive season, the quick BizBoost from Egwafin was a lifesaver. The process was straightforward, without the endless paperwork traditional banks ask for.",
       rating: 5
     },
     {
